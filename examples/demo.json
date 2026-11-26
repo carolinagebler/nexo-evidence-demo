@@ -1,0 +1,29 @@
+{
+  "case_id": "SYNTHETIC-001",
+  "events": [
+    {
+      "id": "ev-1",
+      "kind": "filing",
+      "date": "2026-11-10"
+    },
+    {
+      "id": "ev-2",
+      "kind": "hearing",
+      "date": "2026-12-10"
+    }
+  ],
+  "documents": [
+    {
+      "id": "doc-1",
+      "event_id": "ev-1",
+      "reported_date": "2026-11-10",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "id": "doc-2",
+      "event_id": "ev-2",
+      "reported_date": "2026-12-11",
+      "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    }
+  ]
+}
